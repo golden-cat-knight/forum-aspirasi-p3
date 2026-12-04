@@ -82,7 +82,7 @@ html, body{
 }
 
 body{
-    background-image: url("/components/src/schale.jpeg");
+    background-image: url("components/src/schale.jpeg");
     background-size: cover;
     background-position: center;
     background-repeat: no-repeat;
